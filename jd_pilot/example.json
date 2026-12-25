@@ -1,0 +1,114 @@
+{
+  "asof": "2026-12-17",
+  "cohort": "shower_general_mobile",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "available": "2026-12-09",
+      "cohort": "shower_general_mobile",
+      "clicks": 600,
+      "revenue": 12000
+    },
+    {
+      "date": "2026-12-02",
+      "available": "2026-12-10",
+      "cohort": "shower_general_mobile",
+      "clicks": 600,
+      "revenue": 12000
+    },
+    {
+      "date": "2026-12-12",
+      "available": "2026-12-20",
+      "cohort": "shower_general_mobile",
+      "clicks": 500,
+      "revenue": 50000
+    }
+  ],
+  "base": {
+    "approved_scope": true,
+    "complete": true,
+    "single_sku": true,
+    "in_stock": true,
+    "active": true,
+    "normal_day": true,
+    "manual_control_clear": true,
+    "stable_coefficients": true,
+    "campaignType": 2,
+    "putType": 3,
+    "automatedBiddingType": 0,
+    "watermark_lag_min": 10,
+    "cooldown_h": 4,
+    "changes_today": 0,
+    "report": {
+      "shop": "demo",
+      "pin": "testA",
+      "campaignId": "101",
+      "groupId": "201",
+      "keywordName": "恒温花洒",
+      "targetingType": "1",
+      "platform": 1
+    },
+    "listing": [
+      {
+        "shop": "demo",
+        "pin": "testA",
+        "campaignId": "101",
+        "groupId": "201",
+        "keywordName": "恒温花洒",
+        "id": "301",
+        "type": 1,
+        "keyWordType": 1,
+        "searchPromoteRankEnable": 0,
+        "keywordPCPrice": "3.00",
+        "keywordWlPrice": "4.00"
+      }
+    ],
+    "opening": "4.00",
+    "floor": "2.00",
+    "cap": "5.00",
+    "tick": "0.10",
+    "expected_pair": [
+      "3.00",
+      "4.00"
+    ],
+    "clicks": 200,
+    "cost": 600,
+    "sales": 5500,
+    "share": "0.15",
+    "spent": 1600,
+    "budget": 5000,
+    "curve": "0.40",
+    "store_spend": 6000,
+    "sales_low": 120000,
+    "target_rate": "0.08",
+    "reserved": 3000,
+    "risk_reserve": 200,
+    "weak_exposure": true,
+    "growth_ok": true
+  },
+  "cases": {
+    "raise": {},
+    "lower": {
+      "sales": 2000,
+      "spent": 2400
+    },
+    "unchanged": {
+      "sales": 4000
+    },
+    "unknown_channel": {
+      "complete": false
+    },
+    "manual_edit": {
+      "expected_pair": [
+        "3.00",
+        "4.20"
+      ]
+    },
+    "no_headroom": {
+      "reserved": 3600
+    },
+    "cold_start": {
+      "clicks": 30
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "data": "synthetic_demo",
+  "development_blocks": 13,
+  "holdout_blocks": 4,
+  "baseline_weight": 50,
+  "candidate_weight": 200,
+  "baseline_click_weighted_MAE": 7.7433,
+  "candidate_click_weighted_MAE": 8.439,
+  "recommendation": "retain",
+  "auto_publish": false
+}

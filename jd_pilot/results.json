@@ -1,0 +1,75 @@
+{
+  "prior": "20",
+  "mode": "OFFLINE",
+  "cases": {
+    "raise": {
+      "action": "UP",
+      "reason": "efficient_underpace",
+      "keyword_id": "301",
+      "devType": 2,
+      "old": "4.00",
+      "value": "26.0000",
+      "ratio": "1.3000",
+      "pace": "0.8000",
+      "headroom": "600.00",
+      "new": "4.20",
+      "review_pair": [
+        "3.00",
+        "4.20"
+      ]
+    },
+    "lower": {
+      "action": "DOWN",
+      "reason": "inefficient_pressure",
+      "keyword_id": "301",
+      "devType": 2,
+      "old": "4.00",
+      "value": "12.0000",
+      "ratio": "0.6000",
+      "pace": "1.2000",
+      "headroom": "600.00",
+      "new": "3.80",
+      "review_pair": [
+        "3.00",
+        "3.80"
+      ]
+    },
+    "unchanged": {
+      "action": "HOLD",
+      "reason": "hold_or_review",
+      "keyword_id": "301",
+      "devType": 2,
+      "old": "4.00",
+      "value": "20.0000",
+      "ratio": "1.0000",
+      "pace": "0.8000",
+      "headroom": "600.00"
+    },
+    "unknown_channel": {
+      "action": "HOLD",
+      "reason": "complete"
+    },
+    "manual_edit": {
+      "action": "HOLD",
+      "reason": "external_change"
+    },
+    "no_headroom": {
+      "action": "HOLD",
+      "reason": "hold_or_review",
+      "keyword_id": "301",
+      "devType": 2,
+      "old": "4.00",
+      "value": "26.0000",
+      "ratio": "1.3000",
+      "pace": "0.8000",
+      "headroom": "0.00"
+    },
+    "cold_start": {
+      "action": "HOLD",
+      "reason": "insufficient_history",
+      "keyword_id": "301",
+      "devType": 2,
+      "old": "4.00"
+    }
+  }
+}
